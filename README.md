@@ -35,7 +35,7 @@
 | 🟩 | **Claude Edu** | Everyday work, teaching, research, and software development, *except* patient or participant health information | Claude chat, the Claude desktop app, **Claude Code** (terminal, desktop, and VS Code) |
 | 🟥 | **Claude Secure** | Protected health information (PHI), at the minimum necessary, under WashU's HIPAA agreement | Chat and Projects. **Not for Claude Code.** |
 
-- **Sign in with your WashU account**, not a personal one. In Claude Code, run `/status` to check.
+- **Sign in with your @wustl.edu account**, not a personal one, in every AI tool. In Claude Code, run `/status` to check.
 - **Never put PHI in Claude Code** or in a repository it can read. If a project needs PHI in an application or pipeline, talk to WashU IT before you build.
 - Your IRB protocol or data use agreement still applies. See [ai.wustl.edu](https://ai.wustl.edu/) for approved tools and data guidance.
 
@@ -149,7 +149,7 @@ Learn more: [VS Code docs](https://code.visualstudio.com/docs)
 ## 6. Claude Code and the Claude desktop app
 
 **Claude Code** is an AI coding agent that reads your project, runs commands, and edits files with your approval.
-The **Claude desktop app** gives you Claude chat plus a Code view. Sign in to both with your WashU Claude Edu account.
+The **Claude desktop app** gives you Claude chat plus a Code view. Sign in to both with your WashU Claude Edu account (your @wustl.edu email).
 
 ```bash
 # Claude Code: macOS / Linux
@@ -171,7 +171,7 @@ claude
 
 **First steps**
 
-1. Run `/status` to confirm you're signed in with your WashU account.
+1. Run `/status` and confirm it shows your **@wustl.edu** email.
 2. Run `/init` to create a `CLAUDE.md` with your project's commands and rules, then edit it. [`templates/CLAUDE.md`](templates/CLAUDE.md) is a starting point for any language.
 3. Add deny rules for secrets. See [Claude Code at WashU](https://github.com/washu-ent-ai-training/guide-claude-code-at-washu).
 
