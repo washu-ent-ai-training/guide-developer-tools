@@ -156,6 +156,8 @@ Learn more: [VS Code docs](https://code.visualstudio.com/docs)
 **Claude Code** is an AI coding agent that reads your project, runs commands, and edits files with your approval.
 The **Claude desktop app** gives you Claude chat plus a Code view. Sign in to both with the WashU-managed Claude Edu account.
 
+The `curl ... | bash` and `irm ... | iex` lines run the vendor's install script; only run them from the official URLs shown.
+
 ```bash
 # Claude Code: macOS / Linux
 curl -fsSL https://claude.ai/install.sh | bash
@@ -179,6 +181,7 @@ claude
 1. Run `/status` and confirm it shows **WashU's organization**, not a personal account.
 2. Run `/init` to create a `CLAUDE.md` with your project's commands and rules, then edit it. [`templates/CLAUDE.md`](templates/CLAUDE.md) is a starting point for any language.
 3. Add deny rules for secrets. See [Claude Code at WashU](https://github.com/washu-ent-ai-training/guide-claude-code-at-washu).
+4. Use the minimum data needed, and delete sessions when you're done.
 
 **More:** [Claude Code at WashU](https://github.com/washu-ent-ai-training/guide-claude-code-at-washu) (guardrails and templates) ·
 [Claude Code Tips and Tricks](https://github.com/washu-ent-ai-training/guide-claude-code-tips) ·
