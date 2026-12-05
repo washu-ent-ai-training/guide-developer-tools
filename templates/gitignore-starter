@@ -1,0 +1,30 @@
+# Starter .gitignore: rename to .gitignore. Keeps secrets and build output out of Git.
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.claude/settings.local.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Go
+/bin/
+
+# C# / .NET
+bin/
+obj/
+
+# Editors and OS
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db

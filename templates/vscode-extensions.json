@@ -1,0 +1,11 @@
+{
+  "//": "Save as .vscode/extensions.json. VS Code will suggest these to anyone who opens the project.",
+  "recommendations": [
+    "anthropic.claude-code",
+    "ms-python.python",
+    "dbaeumer.vscode-eslint",
+    "golang.go",
+    "ms-dotnettools.csdevkit",
+    "github.vscode-pull-request-github"
+  ]
+}
